@@ -59,20 +59,6 @@ May 2022 - May 2023
 
 ----
 
-**Junior Resident Doctor**
-
-Department of Psychiatry, Saveetha Medical College, India
-
-July 2020 - September 2020
-
-----
-
-**Intern Doctor**
-
-Madras Medical College, Chennai, India
-
-March 2019 - March 2020
-
 {{< figure
     src="../images/avatar.png"
     caption="The tri-angled truth."
